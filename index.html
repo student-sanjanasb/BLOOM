@@ -1,0 +1,740 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLOOM 🌷</title>
+
+    
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, serif;
+            background: linear-gradient(135deg, #fff0f5, #f3e8ff, #fff5e6);
+            min-height: 100vh;
+            color: #6d4b61;
+            padding: 25px;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.8);
+            border-radius: 25px;
+            padding: 35px;
+            max-width: 850px;
+            margin: 30px auto;
+            box-shadow: 0 10px 40px rgba(190,140,170,0.15);
+        }
+
+        .center {
+            text-align: center;
+        }
+
+        .flower {
+            font-size: 55px;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            color: #c76b96;
+            letter-spacing: 5px;
+            margin-bottom: 15px;
+            font-size: 45px;
+        }
+
+        h2, h3 {
+            color: #c76b96;
+            margin-bottom: 15px;
+        }
+
+        p {
+            line-height: 1.8;
+        }
+
+        .subtitle {
+            margin: 15px 0;
+        }
+
+        button {
+            background: #d98eb2;
+            color: white;
+            border: none;
+            padding: 13px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+            margin: 8px;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #c76b96;
+            transform: translateY(-2px);
+        }
+
+        .mood-button {
+            background: #f8e5ef;
+            color: #8b5978;
+            font-size: 17px;
+        }
+
+        .mood-button:hover {
+            background: #efd0e1;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .creator {
+            margin-top: 30px;
+            color: #a8879b;
+            font-size: 13px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .tile {
+            background: #fff4f8;
+            padding: 25px;
+            border-radius: 20px;
+            text-align: center;
+        }
+
+        .tile .emoji {
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        .message {
+            background: #fff4f8;
+            border-radius: 20px;
+            padding: 25px;
+            margin-top: 20px;
+            line-height: 1.8;
+        }
+
+        .quote {
+            font-style: italic;
+            font-size: 19px;
+            line-height: 1.8;
+        }
+
+        footer {
+            text-align: center;
+            margin: 25px;
+            color: #a8879b;
+            font-size: 13px;
+        }
+
+        @media(max-width:600px) {
+            body {
+                padding: 10px;
+            }
+
+            .card {
+                padding: 25px 18px;
+            }
+
+            h1 {
+                font-size: 35px;
+            }
+        }
+    #gardenSection {
+    background: linear-gradient(135deg, #fff0f6, #fce4ec);
+    min-height: 100vh;
+    padding: 30px;
+    text-align: center;
+    color: #5a3d4e;
+}
+
+#gardenSection h2 {
+    color: #d65a8a;
+    margin-bottom: 15px;
+}
+
+#gardenFlowers div {
+    background: #ffffff;
+    padding: 15px;
+    margin: 12px auto;
+    border-radius: 15px;
+    max-width: 300px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+.garden-container {
+    background: linear-gradient(135deg, #fff0f6, #fce4ec);
+    min-height: 100vh;
+    padding: 35px 20px;
+    text-align: center;
+    color: #70465b;
+    box-sizing: border-box;
+}
+
+.garden-container h1 {
+    color: #d65a8a;
+    font-size: 30px;
+}
+
+.garden-subtitle {
+    color: #a45c7d;
+    font-style: italic;
+}
+
+.garden-message {
+    background: white;
+    padding: 20px;
+    margin: 25px auto;
+    border-radius: 18px;
+    max-width: 450px;
+}
+
+.flower-card {
+    background: white;
+    padding: 15px;
+    margin: 12px auto;
+    border-radius: 15px;
+    max-width: 300px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.garden-container button {
+    background: #d65a8a;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 20px;
+    margin-top: 25px;
+    cursor: pointer;
+} 
+
+#gardenSection {
+    min-height: 100vh;
+    padding: 40px 20px;
+    box-sizing: border-box;
+    background-color: #fff0f6 !important;
+
+    background-image:
+        radial-gradient(ellipse 18px 32px at 50% 25%, #f5b5ce 95%, transparent 100%),
+        radial-gradient(ellipse 18px 32px at 75% 50%, #f5b5ce 95%, transparent 100%),
+        radial-gradient(ellipse 18px 32px at 50% 75%, #f5b5ce 95%, transparent 100%),
+        radial-gradient(ellipse 18px 32px at 25% 50%, #f5b5ce 95%, transparent 100%),
+        radial-gradient(circle at 50% 50%, #f8d77e 0 9px, transparent 10px),
+        linear-gradient(135deg, #fff0f6, #fff8ed) !important;
+
+    background-size: 220px 220px;
+    background-repeat: repeat;
+}
+    </style>
+</head>
+
+<body>
+
+    <!-- WELCOME SCREEN -->
+
+    <div class="card center" id="welcome">
+        <div class="flower">🌷</div>
+
+        <h1>BLOOM</h1>
+
+        <p>A little space for your thoughts,</p>
+        <p>feelings and memories.</p>
+
+        <p class="subtitle">
+            <i>No judgment. No pressure. Just you. ♡</i>
+        </p>
+
+        <button onclick="enterBloom()">Enter my space ✨</button>
+
+        <p class="creator">
+            Created with love by Sanjana Bendigeri ♡
+        </p>
+    </div>
+
+
+    <!-- DASHBOARD -->
+
+    <div class="hidden" id="dashboard">
+
+        <div class="card center">
+            <div class="flower">🪷</div>
+
+            <h1>BLOOM</h1>
+
+            <h2>Welcome to your little world ♡</h2>
+
+            <p>
+                Whatever today feels like,<br>
+                you deserve a little kindness.
+            </p>
+        </div>
+
+
+        <!-- MOOD SECTION -->
+
+        <div class="card center">
+            <h2>How are you feeling today? 🌸</h2>
+
+            <p>You don't have to hide how you feel here.</p>
+
+            <div class="grid">
+
+                <button class="mood-button" onclick="chooseMood('Happy 😊')">
+                    😊 Happy
+                </button>
+
+                <button class="mood-button" onclick="chooseMood('Sad 🌧️')">
+                    🌧️ Sad
+                </button>
+
+                <button class="mood-button" onclick="chooseMood('Anxious 🌷')">
+                    🫧 Anxious
+                </button>
+
+                <button class="mood-button" onclick="chooseMood('Angry 🌋')">
+                    🌋 Angry
+                </button>
+
+                <button class="mood-button" onclick="chooseMood('Lonely 🌙')">
+                    🌙 Lonely
+                </button>
+
+                <button class="mood-button" onclick="chooseMood('Overwhelmed 🦋')">
+                    🦋 Overwhelmed
+                </button>
+
+                <button class="mood-button" onclick="chooseMood('Calm 🍃')">
+                    🍃 Calm
+                </button>
+
+                <button class="mood-button" onclick="chooseMood('Motivated ✨')">
+                    ✨ Motivated
+                </button>
+
+            </div>
+
+            <div class="message hidden" id="moodMessage"></div>
+        </div>
+
+
+        <!-- FEATURES -->
+
+        <div class="card">
+            <h2 class="center">Your little corners ♡</h2>
+
+            <div class="grid">
+
+            <div class="tile">
+    <div class="emoji">📔</div>
+    <h3>My Diary</h3>
+    <p>Your thoughts, your pages.</p>
+    <button onclick="openDiary()">Open my diary</button>
+</div>   
+
+<div class="tile" onclick="openGarden()">
+    <div class="emoji">🌷</div>
+    <h3>My Mood Garden</h3>
+    <p>Watch your feelings bloom.</p>
+</div>                
+
+                <div class="tile">
+                    <div class="emoji">💌</div>
+                    <h3>Quote Corner</h3>
+                    <p>Words for your heart.</p>
+                    <button onclick="showQuote()">Read a quote</button>
+                </div>
+
+                <div class="tile" onclick="openMemories()">
+                    <div class="emoji">🧸</div>
+                    <h3>Little Memories</h3>
+                    <p>Small moments worth keeping.</p>
+                </div>
+
+            </div>
+
+            <div class="message hidden center" id="quoteBox">
+                <p class="quote" id="quoteText"></p>
+                <button onclick="showQuote()">Another quote ✨</button>
+            </div>
+        </div>
+
+    </div>
+<div class="card hidden" id="diarySection">
+
+    <h2 class="center">My little diary 📖</h2>
+
+    <p class="center">This is your space. Write freely. ♡</p>
+
+    <br>
+
+    <input type="text" id="diaryTitle" placeholder="Give your entry a title..."
+    style="width:100%;padding:12px;border-radius:15px;border:1px solid #e8c5d8;margin-bottom:15px;">
+
+    <textarea id="diaryEntry" placeholder="What's on your mind today?"
+    style="width:100%;height:180px;padding:15px;border-radius:15px;border:1px solid #e8c5d8;font-family:Georgia;font-size:16px;"></textarea>
+
+    <div class="center">
+        <button onclick="saveDiary()">Save my entry ♡</button>
+        <button onclick="closeDiary()">Close</button>
+    </div>
+
+    <div id="savedEntries"></div>
+
+    <p style="font-size:12px;color:#a8879b;margin-top:20px;">
+        Entries are saved in this browser on this device.
+        Browser storage is not encrypted, so avoid writing highly sensitive information.
+    </p>
+
+</div>
+    <footer>
+        BLOOM 🌷 · Breathe · Let go · Open up · Overcome · Move forward
+    </footer>
+
+
+    <script>
+        function openMemories() {
+    document.getElementById("dashboard").classList.add("hidden");
+    document.getElementById("memoriesSection").classList.remove("hidden");
+    showMemories();
+}
+
+function closeMemories() {
+    document.getElementById("memoriesSection").classList.add("hidden");
+    document.getElementById("dashboard").classList.remove("hidden");
+}
+
+function saveMemory() {
+    const input = document.getElementById("memoryInput");
+    const memory = input.value.trim();
+
+    if (!memory) return;
+
+    let memories = JSON.parse(localStorage.getItem("bloomMemories")) || [];
+    memories.push(memory);
+    localStorage.setItem("bloomMemories", JSON.stringify(memories));
+
+    input.value = "";
+    showMemories();
+}
+
+function showMemories() {
+    const memories = JSON.parse(localStorage.getItem("bloomMemories")) || [];
+    const list = document.getElementById("memoryList");
+
+    list.innerHTML = "";
+
+    memories.forEach(memory => {
+        const item = document.createElement("p");
+        item.textContent = "🌷 " + memory;
+        list.appendChild(item);
+    });
+}
+
+        function enterBloom() {
+            document.getElementById("welcome").classList.add("hidden");
+            document.getElementById("dashboard").classList.remove("hidden");
+        }
+
+        
+function chooseMood(mood) {
+
+    const moodGuides = {
+
+        "Happy 😊": {
+            explanation: "It's wonderful to experience happiness. You don't have to rush past a good moment.",
+            tips: [
+                "Notice what made today feel good.",
+                "Share your happiness with someone.",
+                "Save this moment in your Little Memories.",
+                "Allow yourself to enjoy it without guilt."
+            ],
+            quote: "Happiness depends upon ourselves. — Aristotle",
+            reminder: "You deserve to enjoy the good moments too. ♡"
+        },
+
+        "Sad 🌧️": {
+            explanation: "Sadness is a human feeling. You don't have to pretend to be okay when you're not.",
+            tips: [
+                "Give yourself permission to slow down.",
+                "Talk to someone you trust instead of carrying everything alone.",
+                "Listen to music or do something gentle that comforts you.",
+                "Write down what has been weighing on your mind."
+            ],
+            quote: "Even the darkest night will end and the sun will rise. — Victor Hugo",
+            reminder: "This feeling deserves care, and you deserve support. You don't have to figure everything out today. ♡"
+        },
+
+        "Anxious 🌷": {
+            explanation: "When things feel uncertain, your mind may try to prepare for everything at once. You can return to the present, one moment at a time.",
+            tips: [
+                "Take a few slow, comfortable breaths.",
+                "Notice five things you can see around you.",
+                "Write down what's worrying you and what you can actually do right now.",
+                "Talk to someone who helps you feel safe and understood."
+            ],
+            quote: "Nothing can bring you peace but yourself. — Ralph Waldo Emerson",
+            reminder: "You only need to handle the next small step, not every possible future. ♡"
+        },
+
+        "Angry 🌋": {
+            explanation: "Anger can sometimes tell you that something hurt you, frustrated you or crossed a boundary.",
+            tips: [
+                "Give yourself a little space before responding.",
+                "Try describing what upset you without blaming yourself.",
+                "Do something calming that doesn't hurt you or anyone else.",
+                "When you're ready, communicate what bothered you clearly."
+            ],
+            quote: "Speak when you are angry and you will make the best speech you will ever regret. — Ambrose Bierce",
+            reminder: "Your feelings are valid. You can choose how to respond to them. ♡"
+        },
+
+        "Lonely 🌙": {
+            explanation: "Loneliness can happen even when you're surrounded by people. Sometimes it's the feeling of not being understood or connected.",
+            tips: [
+                "Send a small message to someone you feel comfortable with.",
+                "Spend some time around people, even through a simple conversation.",
+                "Do something you enjoy, such as reading, drawing or listening to music.",
+                "Think about what kind of connection you're missing and take one small step toward it."
+            ],
+            quote: "No man is an island. — John Donne",
+            reminder: "You deserve meaningful connections. Finding them takes time, and you don't have to rush. ♡"
+        },
+
+        "Overwhelmed 🦋": {
+            explanation: "When too many things demand your attention, everything can feel equally urgent. It's okay to simplify.",
+            tips: [
+                "Write down everything that's on your mind.",
+                "Choose just one small task to begin with.",
+                "Take a short break away from your tasks.",
+                "Ask for help if you need it. You don't have to do everything alone."
+            ],
+            quote: "Have patience with all things, but chiefly have patience with yourself. — Saint Francis de Sales",
+            reminder: "You are a person, not a productivity machine. Rest and help are allowed. ♡"
+        },
+
+        "Calm 🍃": {
+            explanation: "Peaceful moments can help you reconnect with yourself. You can appreciate this feeling without needing to hold onto it forever.",
+            tips: [
+                "Notice what is making you feel peaceful.",
+                "Spend a few minutes doing something without rushing.",
+                "Enjoy your surroundings.",
+                "Save this moment in your Little Memories."
+            ],
+            quote: "Nothing is worth more than this day. — Goethe",
+            reminder: "You can enjoy this moment just as it is. ♡"
+        },
+
+        "Motivated ✨": {
+            explanation: "Motivation can help you begin, but you don't need to do everything at once to make progress.",
+            tips: [
+                "Choose one goal for today.",
+                "Break it into small steps.",
+                "Celebrate progress, not just the final result.",
+                "Remember that taking breaks doesn't erase your progress."
+            ],
+            quote: "It is never too late to be what you might have been. — George Eliot",
+            reminder: "You can grow at your own pace. Small steps count too. ♡"
+        }
+        
+    };
+
+    const guide = moodGuides[mood];
+    const box = document.getElementById("moodMessage");
+ const savedMoods = JSON.parse(localStorage.getItem("bloomMoods")) || [];
+savedMoods.push(mood);
+localStorage.setItem("bloomMoods", JSON.stringify(savedMoods));   
+
+    box.innerHTML = `
+        <h3>${mood}</h3>
+
+        <p>${guide.explanation}</p>
+
+        <br>
+
+        <h3>🌷 Little things you can try</h3>
+
+        <ul style="text-align:left; padding-left:25px; line-height:2;">
+            ${guide.tips.map(tip => `<li>${tip}</li>`).join("")}
+        </ul>
+
+        <br>
+
+        <h3>💌 Words for your heart</h3>
+
+        <p><i>${guide.quote}</i></p>
+
+        <br>
+
+        <h3>♡ A reminder from BLOOM</h3>
+
+        <p>${guide.reminder}</p>
+    `;
+
+    box.classList.remove("hidden");
+}
+
+
+            
+
+
+        const quotes = [
+            {
+                text: "It is never too late to be what you might have been.",
+                author: "George Eliot"
+            },
+            {
+                text: "There is no charm equal to tenderness of heart.",
+                author: "Jane Austen"
+            },
+            {
+                text: "The butterfly counts not months but moments, and has time enough.",
+                author: "Rabindranath Tagore"
+            },
+            {
+                text: "Hope is the thing with feathers that perches in the soul.",
+                author: "Emily Dickinson"
+            },
+            {
+                text: "Nothing is worth more than this day.",
+                author: "Johann Wolfgang von Goethe"
+            }
+        ];
+
+        let quoteIndex = 0;
+
+        function showQuote() {
+
+            const box = document.getElementById("quoteBox");
+            const text = document.getElementById("quoteText");
+
+            text.innerHTML = "&ldquo;" + quotes[quoteIndex].text +
+                "&rdquo;<br><br>— " + quotes[quoteIndex].author;
+
+            box.classList.remove("hidden");
+
+            quoteIndex++;
+
+            if (quoteIndex >= quotes.length) {
+                quoteIndex = 0;
+            }
+        }
+function openDiary() {
+    document.getElementById("diarySection").classList.remove("hidden");
+    loadDiary();
+    document.getElementById("diarySection").scrollIntoView({ behavior: "smooth" });
+}
+
+function closeDiary() {
+    document.getElementById("diarySection").classList.add("hidden");
+}
+
+function saveDiary() {
+    const title = document.getElementById("diaryTitle").value.trim();
+    const entry = document.getElementById("diaryEntry").value.trim();
+
+    if (!title || !entry) {
+        alert("Please write a title and your entry first ♡");
+        return;
+    }
+
+    const entries = JSON.parse(localStorage.getItem("bloomEntries") || "[]");
+
+    entries.unshift({
+        title: title,
+        entry: entry,
+        date: new Date().toLocaleString()
+    });
+
+    localStorage.setItem("bloomEntries", JSON.stringify(entries));
+
+    document.getElementById("diaryTitle").value = "";
+    document.getElementById("diaryEntry").value = "";
+
+    loadDiary();
+    alert("Your diary entry is saved! 🌷");
+}
+
+function loadDiary() {
+    const entries = JSON.parse(localStorage.getItem("bloomEntries") || "[]");
+    const container = document.getElementById("savedEntries");
+
+    container.innerHTML = "<h3 style='margin-top:25px;'>My saved pages ♡</h3>";
+
+    entries.forEach(function(item) {
+        const card = document.createElement("div");
+        card.className = "message";
+
+        const heading = document.createElement("h3");
+        heading.textContent = item.title;
+
+        const date = document.createElement("small");
+        date.textContent = item.date;
+
+        const content = document.createElement("p");
+        content.textContent = item.entry;
+        content.style.whiteSpace = "pre-wrap";
+        content.style.marginTop = "12px";
+
+        card.appendChild(heading);
+        card.appendChild(date);
+        card.appendChild(content);
+
+        container.appendChild(card);
+    });
+}
+function openGarden() {
+    document.getElementById("dashboard").classList.add("hidden");
+
+    const garden = document.getElementById("gardenSection");
+    garden.classList.remove("hidden");
+
+    const moods = JSON.parse(localStorage.getItem("bloomMoods")) || [];
+    const flowers = document.getElementById("gardenFlowers");
+
+    flowers.innerHTML = "";
+
+    if (moods.length === 0) {
+        flowers.innerHTML = "<p>Your garden is waiting for its first flower 🌱</p>";
+    } else {
+        moods.forEach(mood => {
+            const flower = document.createElement("div");
+            flower.className = "flower-card";
+            flower.textContent = "🌷 " + mood;
+            flowers.appendChild(flower);
+        });
+    }
+}
+
+function closeGarden() {
+    document.getElementById("gardenSection").classList.add("hidden");
+    document.getElementById("dashboard").classList.remove("hidden");
+}
+    </script>
+<section id="gardenSection" class="hidden">
+    <div class="garden-container">
+        <h1>🌷 My Mood Garden</h1>
+        <p class="garden-subtitle">
+            Every feeling deserves a little space to grow.
+        </p>
+
+        <div class="garden-message">
+            Your feelings are flowers, and every day is a chance to bloom. 💗
+        </div>
+
+        <h2>🌸 Your Little Flowers</h2>
+        <div id="gardenFlowers"></div>
+
+        <button onclick="closeGarden()">← Back to my space</button>
+    </div>
+</section>
+</body>
+</html>
